@@ -1,0 +1,4 @@
+services:
+  - type: static # Statischer Website-Service
+    name: f1g-test-website 
+    rootDir: .
